@@ -1,13 +1,16 @@
 
 import Default from "./components/Default";
+import Counter from "./components/Counter";
+import Header from "./components/Header";
+
 
 import React from 'react'
 
 const App = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-gray-50">
-      <Default/>
-    </div>
+    <main >
+      <Header/>
+    </main>
   )
 }
 

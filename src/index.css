@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+
+
+@layers utilities{
+    .button{
+        @apply flex justify-center items-center gap-2 px-7 py-4 border  text-lg leading-none bg-blue-500 rounded-full text-white border-cyan-700
+    }
+}

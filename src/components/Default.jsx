@@ -24,7 +24,7 @@ const Default = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gray-100 flex items-center justify-center p-6">
+    <div className="min-h-screen bg-gray-700 flex items-center justify-center p-6">
       <div className="w-full max-w-md bg-white shadow-xl rounded-2xl p-6">
         <h1 className="text-2xl font-bold text-center text-indigo-600 mb-4">
           ✅ My Todo App
